@@ -1,0 +1,6 @@
+- This poll is created for KU community who wants to conduct surveys and polls.
+- This poll can specify a date range for the survey.
+- This poll provides an ability to submit a choice on poll items and view or modify one's choice.
+- This poll allows every user to see the results of a poll or survey.
+- This poll's question is not visible to web visitors before the opening date.
+- This poll's question and results can still be viewed after the closing date.
