@@ -1,6 +1,10 @@
-1. This poll is created for KU community who wants to conduct surveys and polls.
-2. This poll can specify a date range for the survey.
-3. This poll provides an ability to submit a choice on poll items and view or modify one's choice.
-4. This poll allows every user to see the results of a poll or survey.
-5. This poll's question is not visible to web visitors before the opening date.
-6. This poll's question and results can still be viewed after the closing date.
+1. This poll can define the date range of the polls.
+2. The interface is easy to use and perspicuous.
+3. This poll is created for people who want to produce the polls.
+4. This poll can view the result for the users.
+5. This poll can edit anytime before submitting the form.
+6. Users can create polls with multiple choices or text.
+7. Poll's question is not allow to visible before the opening date.
+8. All of the questions must be finished before submitting them.
+
+
