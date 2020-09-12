@@ -1,5 +1,5 @@
 ## Goal
-A working web app that displays poll questions, allows a visitor to select a poll question and response. The application also counts the number of votes for each response and displays a summary of them for a selected poll question.
+An application that displays poll questions and allows a visitor to select a poll question and response. The application also counts the number of votes for each response and displays a summary of them for a selected poll question.
 
 ## Features
 1. Each question in the poll has its own link to the page to display the question and choices. 
