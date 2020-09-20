@@ -1,9 +1,9 @@
-Goal
+- Goal
 An application that displays poll questions and allows a visitor to select a poll question and response. The application also counts the number of votes for each response and displays a summary of them for a selected poll question.
 
-Features
-Each question in the poll has its own link to the page to display the question and choices.
-Visitors can select a choice to submit a vote and their vote will be recorded.
+- Features
+  1. Each question in the poll has its own link to the page to display the question and choices.
+2.Visitors can select a choice to submit a vote and their vote will be recorded.
 The total votes will display after submitted.
 All questions and choices will be recorded in a database.
 Admin can edit every question and choice.
